@@ -159,9 +159,8 @@ https://github.com/mattisdu/uGene/tree/main/Example/example2/example.phyloprofil
 </code>
 
 You can also find at this file location an already clustered file and a simple example of additional statistics.
-<code>
-https://github.com/mattisdu/uGene/tree/main/Example/example2/example.phyloprofile
-</code>
+[example2](https://github.com/mattisdu/uGene/tree/main/Example/example2/)
+
 
 ### Useful Links
 - [uGene](https://github.com/Mattisdu/uGene/)
