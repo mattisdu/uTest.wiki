@@ -143,14 +143,14 @@ Finally, it can be summarized that uGene is a tool that is supportive in the ana
 ### Example Datasets
 Within the "example" directory in the file location, you'll find two sets of data samples. The first set showcases simulated data, while the second features genuine data. Open the .phyloprofile or the respective .cluster.csv files. Use the graphical interface of uGenGUI to do so.
 
-As mentioned before, the first example is pretty small and based on a random distribution. Start with this for your first attempts. The expectation for a random distribution, in 3-dimensional space, is one cluster that resembles a full harmonic ball.[Click here](https://github.com/mattisdu/uGene/tree/main/Example/example.phyloprofile)
+As mentioned before, the first example is pretty small and based on a random distribution. Start with this for your first attempts. The expectation for a random distribution, in 3-dimensional space, is one cluster that resembles a full harmonic ball. Find this file [here](https://github.com/mattisdu/uGene/tree/main/Example/example.phyloprofile).
 
-You can also find at this file location an already clustered file and a simple example of additional statistics.[Click here](https://github.com/mattisdu/uGene/tree/main/Example/)
+You can also find at [this](https://github.com/mattisdu/uGene/tree/main/Example/) file location an already clustered file and a simple example of additional statistics.
 
 The second example is based on real data. From this data, you should expect real clusters. These clusters should be more than one and not perfectly round.
-[Click here](https://github.com/mattisdu/uGene/tree/main/Example/example2/example.phyloprofile)
+Find this file [here](https://github.com/mattisdu/uGene/tree/main/Example/example2/example.phyloprofile).
 
-You can also find at this file location an already clustered file and a simple example of additional statistics.[Click here](https://github.com/mattisdu/uGene/tree/main/Example/example2/)
+You can also find at [this](https://github.com/mattisdu/uGene/tree/main/Example/example2/) file location an already clustered file and a simple example of additional statistics.
 
 
 ### Useful Links
