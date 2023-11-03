@@ -140,6 +140,53 @@ With the start of the project, uGeneCore.py was created, which allows phylogenet
 ### Outcome and Summary
 Finally, it can be summarized that uGene is a tool that is supportive in the analysis of phylogenetics. It provides the possibility to display phylogenetic relationships of genes in clusters. We were able to show evidence that suggests the displayed information has biological relevance and is not due to random arrangements. However, it should be noted that a susceptibility to artifacts in the data cannot be ruled out, which is why strong signals in the clusters need to be scrutinized. Extra caution is required when there is a particularly ambiguous presence/absence pattern of a gene and its orthologs. uGene cannot replace a thorough analysis of the genes but is very useful for quickly understanding the available data and identifying genes with interesting phylogenetic properties.
 
+### Input Files Description
+
+Input files are based on standard CSV or TSV formats, which differ in their delimiters: CSV ("Comma-Separated Values") uses commas, TSV ("Tab-Separated Values") uses tabs. A detailed explanation of the CSV format can be found [here](https://de.wikipedia.org/wiki/CSV_(Dateiformat)). Each file is associated with specific guidelines according to its extension, which define the expected content. For example, files with the .phyloprofile extension follow the structure of a TSV file. For all input files, the ASCII character set is mandatory.
+
+##### Phylogenetic Profile Files
+
+Phylogenetic profile files, named as `filename.csv` or `filename.phyloprofile`, contain defined columns, although additional columns are possible but not standard.
+
+| Column Name | Data Type               | Description |
+|-------------|-------------------------|-------------|
+| geneID      | ASCII string, no quotes | Unique identifier of a gene with no restrictions on the source of the ID. |
+| ncbiID      | ASCII string, no quotes | Combination of "ncbi" and the accession number of the taxon. Reference database: [ncbi/Taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/), e.g., ncbi741158 |
+| FAS_F       | Float in ASCII string   | Feature Architecture Score related to the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki) and [here](http://core.izn-ffm.intern/wiki/doku.php?id=julian:fas_feature_architecture_similarity). |
+| FAS_B       | Float in ASCII string   | Feature Architecture Score from the perspective of the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki) and [here](http://core.izn-ffm.intern/wiki/doku.php?id=julian:fas_feature_architecture_similarity). |
+
+##### Cluster Files
+
+Files in the format `filename.cluster.csv` serve the presentation of phylogenetic profiles and uMap analysis values. Here too, additional columns are allowed, which are ignored by uGene.
+
+| Column Name | Data Type             | Description |
+|-------------|-----------------------|-------------|
+| gene1d_x    | Float in ASCII string | X-coordinate of the gene in the one-dimensional uMap cluster |
+| gene2d_x    | Float in ASCII string | X-coordinate of the gene in the two-dimensional uMap cluster |
+| gene2d_y    | Float in ASCII string | Y-coordinate of the gene in the two-dimensional uMap cluster |
+| gene3d_x    | Float in ASCII string | X-coordinate of the gene in the three-dimensional uMap cluster |
+| gene3d_y    | Float in ASCII string | Y-coordinate of the gene in the three-dimensional uMap cluster |
+| gene3d_z    | Float in ASCII string | Z-coordinate of the gene in the three-dimensional uMap cluster |
+
+##### Statistical Files
+
+Additional statistical files are used to perform basic statistical analyses. These CSV files always have three columns, whose order is essential. Column headers can be individually named.
+
+| Column Name | Column Position | Data Type               | Description |
+|-------------|-----------------|-------------------------|-------------|
+| DummyName0  | columns[0]      | ASCII string, no quotes | Identifier for a gene or taxon, match depending on whether genes or taxa are clustered. |
+| DummyName1  | columns[1]      | ASCII string, no quotes | Identifier for a statistical evaluation. Up to 10 different identifiers can be used, from which up to 10 diagrams can be derived. |
+| DummyName2  | columns[2]      | ASCII string, no quotes | Stands for a specific characteristic. The characteristics should be uniquely coded to ensure consistency in the analysis. |
+
+##### Annotated Group Information Files
+
+Input files with annotated group information contain details about the groups individual genes are assigned to. The naming of the groups is variable, but each gene is assigned to exactly one group. These files in CSV format consistently contain three columns with the following designations.
+
+| Column Name      | Data Type     | Description |
+|------------------|---------------|-------------|
+| geneID or ncbiID | ASCII string  | Identifier of a gene or taxon, aligned with the IDs from the dataset. |
+| name             | ASCII string  | The designated name of the group. |
+| color            | RGB color string | The defining color of the group in hexadecimal code, e.g., `#00FF00` |
 ### Example Datasets
 Within the "example" directory in the file location, you'll find two sets of data samples. The first set showcases simulated data, while the second features genuine data. Open the .phyloprofile or the respective .cluster.csv files. Use the graphical interface of uGenGUI to do so.
 
