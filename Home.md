@@ -170,7 +170,7 @@ Files in the format `filename.cluster.csv` serve the presentation of phylogeneti
 
 ##### Statistical Files
 
-Additional statistical files are used to perform basic statistical analyses. These CSV files always have three columns, whose order is essential. Column headers can be individually named.
+Additional statistical files are used to perform basic statistical analyses. These `filename.csv` files always have three columns, whose order is essential. Column headers can be individually named.
 
 | Column Name | Column Position | Data Type               | Description |
 |-------------|-----------------|-------------------------|-------------|
@@ -180,7 +180,7 @@ Additional statistical files are used to perform basic statistical analyses. The
 
 ##### Annotated Group Information Files
 
-Input files with annotated group information contain details about the groups individual genes are assigned to. The naming of the groups is variable, but each gene is assigned to exactly one group. These files in CSV format consistently contain three columns with the following designations.
+Input files with annotated group information contain details about the groups individual genes are assigned to. The naming of the groups is variable, but each gene is assigned to exactly one group. These `filename.csv` files consistently contain three columns with the following designations.
 
 | Column Name      | Data Type     | Description |
 |------------------|---------------|-------------|
