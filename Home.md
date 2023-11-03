@@ -140,7 +140,7 @@ With the start of the project, uGeneCore.py was created, which allows phylogenet
 ### Outcome and Summary
 Finally, it can be summarized that uGene is a tool that is supportive in the analysis of phylogenetics. It provides the possibility to display phylogenetic relationships of genes in clusters. We were able to show evidence that suggests the displayed information has biological relevance and is not due to random arrangements. However, it should be noted that a susceptibility to artifacts in the data cannot be ruled out, which is why strong signals in the clusters need to be scrutinized. Extra caution is required when there is a particularly ambiguous presence/absence pattern of a gene and its orthologs. uGene cannot replace a thorough analysis of the genes but is very useful for quickly understanding the available data and identifying genes with interesting phylogenetic properties.
 
-### Input Files Description
+## Input Files Description
 
 Input files are based on standard CSV or TSV formats, which differ in their delimiters: CSV ("Comma-Separated Values") uses commas, TSV ("Tab-Separated Values") uses tabs. A detailed explanation of the CSV format can be found [here](https://de.wikipedia.org/wiki/CSV_(Dateiformat)). Each file is associated with specific guidelines according to its extension, which define the expected content. For example, files with the .phyloprofile extension follow the structure of a TSV file. For all input files, the ASCII character set is mandatory.
 
@@ -152,8 +152,8 @@ Phylogenetic profile files, named as `filename.csv` or `filename.phyloprofile`, 
 |-------------|-------------------------|-------------|
 | geneID      | ASCII string, no quotes | Unique identifier of a gene with no restrictions on the source of the ID. |
 | ncbiID      | ASCII string, no quotes | Combination of "ncbi" and the accession number of the taxon. Reference database: [ncbi/Taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/), e.g., ncbi741158 |
-| FAS_F       | Float in ASCII string   | Feature Architecture Score related to the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki) and [here](http://core.izn-ffm.intern/wiki/doku.php?id=julian:fas_feature_architecture_similarity). |
-| FAS_B       | Float in ASCII string   | Feature Architecture Score from the perspective of the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki) and [here](http://core.izn-ffm.intern/wiki/doku.php?id=julian:fas_feature_architecture_similarity). |
+| FAS_F       | Float in ASCII string   | Feature Architecture Score related to the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki). |
+| FAS_B       | Float in ASCII string   | Feature Architecture Score from the perspective of the reference gene. More about FAS and the scores [here](https://github.com/BIONF/FAS/wiki). |
 
 ##### Cluster Files
 
